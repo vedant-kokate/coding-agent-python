@@ -1,5 +1,3 @@
-[![progress-banner](https://backend.codecrafters.io/progress/claude-code/4eaff148-1f45-4394-8d39-be3b56986f6d)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
-
 # A small coding agent in Python
 
 A command-line coding agent in about 500 lines of Python. You give it a prompt. It asks a model what to do, runs the tools the model picks (read a file, write a file, run a shell command, load a skill, ask a language server), sends the results back, and repeats until the model answers without calling a tool.
@@ -64,3 +62,5 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.14 or newer.
 | `CODECRAFTERS_LSP_URL` | Optional. Turns on the `LSP` tool and diagnostics. |
 
 The agent runs one prompt (`-p`) and exits. There is no interactive mode, and the conversation isn't saved between runs.
+
+[![progress-banner](https://backend.codecrafters.io/progress/claude-code/4eaff148-1f45-4394-8d39-be3b56986f6d)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
